@@ -1,0 +1,36 @@
+{
+  "files": {
+    "main.css": "/Hotel/static/css/main.d2cb0271.css",
+    "main.js": "/Hotel/static/js/main.14325882.js",
+    "static/media/BanerHeader.png": "/Hotel/static/media/BanerHeader.c799bc8c56accd3fca8e.png",
+    "static/media/deluxeplus_room.png": "/Hotel/static/media/deluxeplus_room.ad777b8d91a5e0d67bae.png",
+    "static/media/family_room.png": "/Hotel/static/media/family_room.2db03d4d305eeec34f4c.png",
+    "static/media/twice_room.png": "/Hotel/static/media/twice_room.698e395c3c0e626cdea0.png",
+    "static/media/deluxe_room.png": "/Hotel/static/media/deluxe_room.4838c5bf96c87111ede1.png",
+    "static/media/CafeThree.png": "/Hotel/static/media/CafeThree.7aae6fe39abf9b90e5f6.png",
+    "static/media/PoolTwo.png": "/Hotel/static/media/PoolTwo.e1fc9174579de6a3643b.png",
+    "static/media/childrenThree.png": "/Hotel/static/media/childrenThree.0416d82c130c24a9a6cc.png",
+    "static/media/PoolOne.png": "/Hotel/static/media/PoolOne.0e12313049c971b8dc39.png",
+    "static/media/childrenFour.png": "/Hotel/static/media/childrenFour.db0d64fdba94ed0e665b.png",
+    "static/media/CafeTwo.png": "/Hotel/static/media/CafeTwo.b2745a16e848c127fc3e.png",
+    "static/media/CafeOne.png": "/Hotel/static/media/CafeOne.8d6beb67c9eb567dfc71.png",
+    "static/media/Rec.png": "/Hotel/static/media/Rec.052579fc1b887bdae151.png",
+    "static/media/RoomPhotoFour.png": "/Hotel/static/media/RoomPhotoFour.5a25215c53faadd81066.png",
+    "static/media/PoolThree.png": "/Hotel/static/media/PoolThree.a1c9fde29efbe76982b3.png",
+    "static/media/childrenTwo.png": "/Hotel/static/media/childrenTwo.b5944f13aab641760164.png",
+    "static/media/childrenOne.png": "/Hotel/static/media/childrenOne.78eaec342269f3599cbe.png",
+    "static/media/PoolFour.png": "/Hotel/static/media/PoolFour.4eed506facb783466f8d.png",
+    "static/media/CafeFour.png": "/Hotel/static/media/CafeFour.bf943f82e6bf3b9d14e0.png",
+    "static/media/RoomPhotoOne.png": "/Hotel/static/media/RoomPhotoOne.245c2f8f26464bc89dfe.png",
+    "static/media/Women.png": "/Hotel/static/media/Women.0f7e2eedf01d288a9008.png",
+    "static/media/RoomPhotoTwo.png": "/Hotel/static/media/RoomPhotoTwo.6f9e3857554cf93b0064.png",
+    "static/media/RoomPhotoThree.png": "/Hotel/static/media/RoomPhotoThree.98e04ec92e2eea2db71a.png",
+    "index.html": "/Hotel/index.html",
+    "main.d2cb0271.css.map": "/Hotel/static/css/main.d2cb0271.css.map",
+    "main.14325882.js.map": "/Hotel/static/js/main.14325882.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d2cb0271.css",
+    "static/js/main.14325882.js"
+  ]
+}
