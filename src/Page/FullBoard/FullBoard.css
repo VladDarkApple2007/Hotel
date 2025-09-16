@@ -1,0 +1,315 @@
+.fullboard-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  font-family: 'Montserrat', sans-serif;
+}
+
+.fullboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.fullboard-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.fullboard-header h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  background: linear-gradient(135deg, #FFB23F 0%, #3F8CFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.fullboard-subtitle {
+  font-size: 1.2rem;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Benefits Section */
+.benefits-section {
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.benefits-section h3 {
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 40px;
+}
+
+.benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.benefit-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.benefit-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.benefit-card h4 {
+  font-size: 1.3rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.benefit-card p {
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Meal Plans */
+.meal-plans {
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.meal-plans h3 {
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 40px;
+}
+
+.meals-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.meal-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.meal-card:hover {
+  transform: translateY(-5px);
+}
+
+.meal-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.meal-icon {
+  width: 60px;
+  height: 60px;
+  background: linear-gradient(135deg, #FFB23F 0%, #3F8CFF 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 24px;
+  margin-right: 20px;
+}
+
+.meal-time h4 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+  margin: 0 0 5px 0;
+}
+
+.meal-time span {
+  color: #666;
+  font-weight: 500;
+}
+
+.meal-items {
+  list-style: none;
+  padding: 0;
+  text-align: left;
+}
+
+.meal-item {
+  padding: 8px 0;
+  color: #555;
+  border-bottom: 1px solid #eee;
+  position: relative;
+  padding-left: 20px;
+}
+
+.meal-item:before {
+  content: "•";
+  color: #FFB23F;
+  font-size: 20px;
+  position: absolute;
+  left: 0;
+}
+
+/* Special Features */
+.special-features {
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.special-features h3 {
+  font-size: 2rem;
+  color: #2c3e50;
+  margin-bottom: 40px;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.feature-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+}
+
+.feature-icon {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, #FFB23F 0%, #3F8CFF 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 20px;
+  margin-right: 15px;
+}
+
+.feature-content h4 {
+  margin: 0 0 5px 0;
+  color: #2c3e50;
+}
+
+.feature-content p {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Pricing Section */
+.pricing-section {
+  text-align: center;
+}
+
+.pricing-card {
+  background: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.pricing-card h4 {
+  font-size: 1.5rem;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.price {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #FFB23F;
+  margin-bottom: 20px;
+}
+
+.price-details {
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.price-details p {
+  color: #666;
+  margin-bottom: 8px;
+  padding-left: 15px;
+  position: relative;
+}
+
+.price-details p:before {
+  content: "✓";
+  color: #4CAF50;
+  position: absolute;
+  left: 0;
+}
+
+.booking-btn {
+  background: linear-gradient(135deg, #FFB23F 0%, #3F8CFF 100%);
+  color: white;
+  border: none;
+  padding: 15px 30px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  width: 100%;
+}
+
+.booking-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .fullboard-header h2 {
+    font-size: 2.2rem;
+  }
+  
+  .meals-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .benefits-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .meal-card {
+    padding: 20px;
+  }
+  
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .fullboard-section {
+    padding: 40px 15px;
+  }
+  
+  .fullboard-header h2 {
+    font-size: 1.8rem;
+  }
+  
+  .meal-header {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .meal-icon {
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+}

@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* Основний стиль для великого екрану */
+.top_navbar_container {
+   font-family: "Montserrat", system-ui;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 10px 20px;
+   max-width: 1200px;
+   margin: 0 auto;
+}
+
+
+.location_top_navbar, .email_top_navbar, .number_top_navbar {
+   font-size: 12px;
+   line-height: 14.63px;
+   padding-left: 14px;
+}
+
+.house_top_navbar_location, .envelope_top_navbar_email, .phone_top_navbar_number {
+   display: flex;
+   align-items: center;
+}
+
+/* Приховати навігацію і показати бургер-меню на екранах до 1000px */
+@media (max-width: 868px) {
+   .top_navbar_container {
+      display: none;
+   }
+}
+
+/* Стиль для бургер-меню */
+.burger_menu_container {
+   display: none;
+   position: relative;
+}
+
+.burger_icon {
+   font-size: 24px;
+   cursor: pointer;
+}
+
+.burger_menu_content {
+   position: absolute;
+   top: 40px;
+   right: 0;
+   background-color: #fff;
+   border: 1px solid #ccc;
+   border-radius: 5px;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+   padding: 10px;
+   display: flex;
+   flex-direction: column;
+   gap: 10px;
+}
+
+.burger_menu_item {
+   font-size: 14px;
+   padding: 5px 10px;
+   cursor: pointer;
+}
+
+.burger_menu_item:hover {
+   background-color: #f0f0f0;
+}
+
+/* Для мобільних пристроїв */
+@media (max-width: 480px) {
+   .burger_menu_content {
+      width: 100%;
+      right: 0;
+   }
+
+   .burger_menu_item {
+      font-size: 12px;
+   }
+}
